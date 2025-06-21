@@ -1,40 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Momotombo realstate</title>
-    <link rel="stylesheet" href="build/css/app.css">
-</head>
-<body>
-    
-    <header class="header inicio">
-        <div class="contenedor contenido-header">
-            <div class="barra">
-                <a href="/">
-                    <img src="build/img/logo.svg" alt="Logotipo de Bienes Raices">
-                </a>
+<?php 
 
-                <div class="mobile-menu">
-                    <img src="build/img/barras.svg" alt="icono menu responsive">
-                </div>
+require 'includes/funciones.php';
+incluirTemplate('header', $inicio = true);
 
-                <div class="derecha">
-                    <img class="dark-mode-boton" src="build/img/dark-mode.svg">
-                    <nav class="navegacion">
-                        <a href="nosotros.html">Nosotros</a>
-                        <a href="anuncios.html">Propiedades</a>
-                        <a href="blog.html">Blog</a>
-                        <a href="contacto.html">Contactanos</a>
-                    </nav>
-                </div>
-   
-                
-            </div> <!--.barra-->
-
-            <h1>Renta de casas y apartamentos</h1>
-        </div>
-    </header>
+?>
 
     <main class="contenedor seccion">
         <h1>Momotombo realstate te ofrece comodidad y calidad</h1>
@@ -65,7 +34,7 @@
             <div class="anuncio">
                 <picture>
                     <source srcset="build/img/anuncio1.webp" type="image/webp">
-                    <source srcset="build/img/anuncio1.jpg" type="image/jpeg">
+                    <source srcset="build/img/anuncio1.jpg" type="image/jpg">
                     <img loading="lazy" src="build/img/anuncio1.jpg" alt="anuncio">
                 </picture>
 
@@ -89,7 +58,7 @@
                         </li>
                     </ul>
 
-                    <a href="anuncio.html" class="boton-amarillo-block">
+                    <a href="anuncio.php" class="boton-amarillo-block">
                         Ver Propiedad
                     </a>
                 </div><!--.contenido-anuncio-->
@@ -122,7 +91,7 @@
                         </li>
                     </ul>
 
-                    <a href="anuncio.html" class="boton-amarillo-block">
+                    <a href="anuncio.php" class="boton-amarillo-block">
                         Ver Propiedad
                     </a>
                 </div><!--.contenido-anuncio-->
@@ -155,7 +124,7 @@
                         </li>
                     </ul>
 
-                    <a href="anuncio.html" class="boton-amarillo-block">
+                    <a href="anuncio.php" class="boton-amarillo-block">
                         Ver Propiedad
                     </a>
                 </div><!--.contenido-anuncio-->
@@ -164,14 +133,14 @@
         </div> <!--.contenedor-anuncios-->
 
         <div class="alinear-derecha">
-            <a href="anuncios.html" class="boton-verde">Ver mas propiedades</a>
+            <a href="anuncios.php" class="boton-verde">Ver mas propiedades</a>
         </div>
     </section>
 
     <section class="imagen-contacto">
         <h2>Encuentra el lugar ideal para rentar</h2>
         <p>Llena el formulario de contacto y nos comunicaremos contigo</p>
-        <a href="contacto.html" class="boton-amarillo">Contactános</a>
+        <a href="contacto.php" class="boton-amarillo">Contactános</a>
     </section>
 
     <div class="contenedor seccion seccion-inferior">
@@ -229,19 +198,8 @@
         </section>
     </div>
 
-    <footer class="footer seccion">
-        <div class="contenedor contenedor-footer">
-            <nav class="navegacion">
-                <a href="nosotros.html">Nosotros</a>
-                <a href="anuncios.html">Propiedades</a>
-                <a href="blog.html">Blog</a>
-                <a href="contacto.html">Contacto</a>
-            </nav>
-        </div>
-
-        <p class="copyright">Derechos Reservados 2025 &copy;</p>
-    </footer>
-
-    <script src="build/js/bundle.min.js"></script>
-</body>
-</html>
+<?php 
+   
+    incluirTemplate('footer');
+   
+?>
