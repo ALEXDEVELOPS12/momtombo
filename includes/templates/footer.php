@@ -8,7 +8,7 @@
             </nav>
         </div>
 
-        <p class="copyright">Derechos Reservados <?php echo date('y'); ?> &copy;</p>
+        <p class="copyright">Derechos Reservados Facultad de Ing <?php echo date('Y'); ?> &copy;</p>
     </footer>
 
     <script src="/build/js/bundle.min.js"></script>

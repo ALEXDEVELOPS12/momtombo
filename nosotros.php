@@ -1,7 +1,7 @@
 <?php 
 
 require 'includes/funciones.php';
-incluirTemplate('header', $inicio = true);
+incluirTemplate('header');
 
 ?>
 
@@ -22,9 +22,14 @@ incluirTemplate('header', $inicio = true);
                     Pioneros en la renta de propiedades de lujo y adaptables a todo tipo de presupuesto
                 </blockquote>
 
-                <p>Proin consequat viverra sapien, malesuada tempor tortor feugiat vitae. In dictum felis et nunc aliquet molestie. Proin tristique commodo felis, sed auctor elit auctor pulvinar. Nunc porta, nibh quis convallis sollicitudin, arcu nisl semper mi, vitae sagittis lorem dolor non risus. Vivamus accumsan maximus est, eu mollis mi. Proin id nisl vel odio semper hendrerit. Nunc porta in justo finibus tempor. Suspendisse lobortis dolor quis elit suscipit molestie. Sed condimentum, erat at tempor finibus, urna nisi fermentum est, a dignissim nisi libero vel est. Donec et imperdiet augue. Curabitur malesuada sodales congue. Suspendisse potenti. Ut sit amet convallis nisi.</p>
+                <p>Momotombo Real Estate inició en Nicaragua en el año 2005 con el compromiso de contribuir al desarrollo de nuestro país ofreciendo al mercado de bienes raíces una forma diferente de ofertar y adquirir propiedades.
 
-                <p>Aliquam lectus magna, luctus vel gravida nec, iaculis ut augue. Praesent ac enim lorem. Quisque ac dignissim sem, non condimentum orci. Morbi a iaculis neque, ac euismod felis. Fusce augue quam, fermentum sed turpis nec, hendrerit dapibus ante. Cras mattis laoreet nibh, quis tincidunt odio fermentum vel. Nulla facilisi.</p>
+Desde nuestros inicios, nos hemos enfocado siempre en brindar la mejor atención a todos y cada uno de nuestros clientes poniendo la honestidad como principio básico de nuestro desempeño.
+
+Hemos laborado en instituciones nacionales e internacionales en donde la confiabilidad y el servicio al cliente son la norma, y en donde la ética profesional se vuelve un elemento crucial.
+
+Momotombo Real Estate es una empresa dinámica y ansiosa de retos que ofrece a nuestros clientes la mejor opción en el mercado de bienes inmuebles, ganándose así su confianza.</p>
+
             </div>
         </div>
     </main>

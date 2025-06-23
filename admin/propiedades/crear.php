@@ -1,5 +1,12 @@
 <?php 
 
+require '../../includes/funciones.php';
+$auth = estaAuth();
+
+if(!$auth){
+    header('Location: /');
+}
+
 require '../../includes/config/database.php';
 
 $db = conectarDB();
@@ -109,7 +116,6 @@ if($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 }
 
-require '../../includes/funciones.php';
 incluirTemplate('header');
 ?>
 
@@ -117,62 +123,71 @@ incluirTemplate('header');
     <main class="contenedor seccion">
         <h1>Nueva propiedad</h1>
 
-        <a href="/admin" class="boton boton-verde rounded">Regresar a incio</a>
+        <a href="/admin" class="btn btn-info rounded">Regresar a incio</a>
 
-        <form class="formulario" method="POST" action="/admin/propiedades/crear.php" enctype="multipart/form-data">
+    <div class="card mt-4">
 
-            <fieldset>
+        <div class="card-header">
+            <h2>Formulario para dar de alta una nueva propiedad en renta</h2>
+        </div>
+        <div class="card-body">
+            <form class="formulario mt-3" method="POST" action="/admin/propiedades/crear.php" enctype="multipart/form-data">
 
-                <legend>Informacion general</legend>
+                <fieldset>
 
-                <label for="nombre_propiedad">Nombre propiedad:</label>
-                <input type="text" id="nombre_propiedad" name="nombre_propiedad" placeholder="Nombre de la propiedad" value="<?php echo $nombre_propiedad; ?>">
+                    <legend>Informacion general</legend>
 
-                <label for="precio">Precio:</label>
-                <input type="number" id="precio" name="precio" placeholder="Precio propiedad" value="<?php echo $precio; ?>">
+                    <label for="nombre_propiedad">Nombre propiedad:</label>
+                    <input type="text" id="nombre_propiedad" name="nombre_propiedad" placeholder="Nombre de la propiedad" value="<?php echo $nombre_propiedad; ?>">
 
-                <label for="precio">Imagen:</label>
-                <input class="form-control-file" type="file" id="imagen" name="imagen" accept="image/jpeg, image/png">
+                    <label for="precio">Precio:</label>
+                    <input type="number" id="precio" name="precio" placeholder="Precio propiedad" value="<?php echo $precio; ?>">
 
-                <label for="descripcion">Descripcion:</label>
-                <textarea id="descripcion" name="descripcion"><?php $descripcion; ?></textarea>
+                    <label for="precio">Imagen:</label>
+                    <input class="form-control-file" type="file" id="imagen" name="imagen" accept="image/jpeg, image/png">
 
-            </fieldset>
+                    <label for="descripcion">Descripcion:</label>
+                    <textarea id="descripcion" name="descripcion"><?php $descripcion; ?></textarea>
 
-            <fieldset>
+                </fieldset>
 
-                <legend>Informacion de la propiedad</legend>
+                <fieldset>
 
-                <label for="habitaciones">Habitaciones:</label>
-                <input type="number" id="habitaciones" name="habitaciones" placeholder="Ej: 3" min="1" max="9" value="<?php echo $habitaciones; ?>">
+                    <legend>Informacion de la propiedad</legend>
 
-                <label for="wc">Baños:</label>
-                <input type="number" id="wc" name="wc" placeholder="Ej: 3" min="1" max="9" value="<?php echo $wc; ?>">
+                    <label for="habitaciones">Habitaciones:</label>
+                    <input type="number" id="habitaciones" name="habitaciones" placeholder="Ej: 3" min="1" max="9" value="<?php echo $habitaciones; ?>">
 
-                <label for="parqueo">Parqueo:</label>
-                <input type="number" id="parqueo" name="parqueo" placeholder="Ej: 3" min="1" max="9" value="<?php echo $parqueo; ?>">
+                    <label for="wc">Baños:</label>
+                    <input type="number" id="wc" name="wc" placeholder="Ej: 3" min="1" max="9" value="<?php echo $wc; ?>">
+
+                    <label for="parqueo">Parqueo:</label>
+                    <input type="number" id="parqueo" name="parqueo" placeholder="Ej: 3" min="1" max="9" value="<?php echo $parqueo; ?>">
 
 
-            </fieldset>
+                </fieldset>
 
-            <fieldset>
+                <fieldset>
 
-            <legend>Agente inmobiliario</legend>
+                <legend>Agente inmobiliario</legend>
 
-            <select name="vendedor">
-                <option value="">--Seleccione--</option>
-                <?php while($vendedor = mysqli_fetch_assoc($resultado)): ?>
+                <select name="vendedor">
+                    <option value="">--Seleccione--</option>
+                    <?php while($vendedor = mysqli_fetch_assoc($resultado)): ?>
 
-                    <option <?php echo $vendedorId === $vendedor['id'] ? 'selected' : ''; ?> value="<?php echo $vendedor['id'] ?>"> <?php echo $vendedor['nombre'] . " " . $vendedor['apellido']; ?> </option>
+                        <option <?php echo $vendedorId === $vendedor['id'] ? 'selected' : ''; ?> value="<?php echo $vendedor['id'] ?>"> <?php echo $vendedor['nombre'] . " " . $vendedor['apellido']; ?> </option>
 
-                <?php endwhile; ?>
-            </select>
+                    <?php endwhile; ?>
+                </select>
 
-            </fieldset>
+                </fieldset>
 
-            <input type="submit" value="Agregar Propiedad" class="boton boton-verde rounded">
+                <input type="submit" value="Agregar Propiedad" class="btn btn-success rounded">
 
-        </form>
+            </form>
+        </div>
+    </div>
+
 
     </main>
 

@@ -1,3 +1,16 @@
+<?php 
+
+if(!isset($_SESSION)){
+    session_start();
+}
+
+$auth = $_SESSION['login'] ?? null;
+
+
+
+?>
+
+
 <!DOCTYPE php>
 <php lang="en">
 <head>
@@ -28,9 +41,17 @@
                         <a href="anuncios.php">Anuncios</a>
                         <a href="blog.php">Blog</a>
                         <a href="contacto.php">Contacto</a>
+                        <?php if($auth): ?>
+                        <a href="cerrar_sesion.php">Cerrar sesion</a>
+                        <?php endif; ?>
                     </nav>
                 </div>
                 
             </div> <!--.barra-->
+
+            <?php if($inicio){
+                echo "<h1>Renta de casas y apartamentos de lujo</h1>";
+            } ?>
+
         </div>
     </header>

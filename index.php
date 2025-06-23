@@ -30,117 +30,20 @@ incluirTemplate('header', $inicio = true);
     <section class="seccion contenedor">
         <h2>Casas y apartamentos en renta</h2>
 
-        <div class="contenedor-anuncios">
-            <div class="anuncio">
-                <picture>
-                    <source srcset="build/img/anuncio1.webp" type="image/webp">
-                    <source srcset="build/img/anuncio1.jpg" type="image/jpg">
-                    <img loading="lazy" src="build/img/anuncio1.jpg" alt="anuncio">
-                </picture>
-
-                <div class="contenido-anuncio">
-                    <h3>Casa de Lujo basica</h3>
-                    <p>Casa con acabados de lujo a un excelente precio (sin muebles)</p>
-                    <p class="precio">$500 mensual</p>
-
-                    <ul class="iconos-caracteristicas">
-                        <li>
-                            <img class="icono" loading="lazy" src="build/img/icono_wc.svg" alt="icono wc">
-                            <p>3</p>
-                        </li>
-                        <li>
-                            <img class="icono" loading="lazy" src="build/img/icono_estacionamiento.svg" alt="icono estacionamiento">
-                            <p>3</p>
-                        </li>
-                        <li>
-                            <img class="icono" loading="lazy" src="build/img/icono_dormitorio.svg" alt="icono habitaciones">
-                            <p>4</p>
-                        </li>
-                    </ul>
-
-                    <a href="anuncio.php" class="boton-amarillo-block">
-                        Ver Propiedad
-                    </a>
-                </div><!--.contenido-anuncio-->
-            </div><!--anuncio-->
-
-            <div class="anuncio">
-                <picture>
-                    <source srcset="build/img/anuncio2.webp" type="image/webp">
-                    <source srcset="build/img/anuncio2.jpg" type="image/jpeg">
-                    <img loading="lazy" src="build/img/anuncio2.jpg" alt="anuncio">
-                </picture>
-
-                <div class="contenido-anuncio">
-                    <h3>Casa en zona recidencial</h3>
-                    <p>Casa con excelente vista, acabados de lujo a un excelente precio</p>
-                    <p class="precio">$700 mensual</p>
-
-                    <ul class="iconos-caracteristicas">
-                        <li>
-                            <img class="icono" loading="lazy" src="build/img/icono_wc.svg" alt="icono wc">
-                            <p>3</p>
-                        </li>
-                        <li>
-                            <img class="icono" loading="lazy" src="build/img/icono_estacionamiento.svg" alt="icono estacionamiento">
-                            <p>3</p>
-                        </li>
-                        <li>
-                            <img class="icono" loading="lazy" src="build/img/icono_dormitorio.svg" alt="icono habitaciones">
-                            <p>4</p>
-                        </li>
-                    </ul>
-
-                    <a href="anuncio.php" class="boton-amarillo-block">
-                        Ver Propiedad
-                    </a>
-                </div><!--.contenido-anuncio-->
-            </div><!--anuncio-->
-
-            <div class="anuncio">
-                <picture>
-                    <source srcset="build/img/anuncio3.webp" type="image/webp">
-                    <source srcset="build/img/anuncio3.jpg" type="image/jpeg">
-                    <img loading="lazy" src="build/img/anuncio3.jpg" alt="anuncio">
-                </picture>
-
-                <div class="contenido-anuncio">
-                    <h3>Casa con piscina</h3>
-                    <p>Casa con excelente vista y piscina, acabados de lujo a un excelente precio</p>
-                    <p class="precio">$200</p>
-
-                    <ul class="iconos-caracteristicas">
-                        <li>
-                            <img class="icono" loading="lazy" src="build/img/icono_wc.svg" alt="icono wc">
-                            <p>3</p>
-                        </li>
-                        <li>
-                            <img class="icono" loading="lazy" src="build/img/icono_estacionamiento.svg" alt="icono estacionamiento">
-                            <p>3</p>
-                        </li>
-                        <li>
-                            <img class="icono" loading="lazy" src="build/img/icono_dormitorio.svg" alt="icono habitaciones">
-                            <p>4</p>
-                        </li>
-                    </ul>
-
-                    <a href="anuncio.php" class="boton-amarillo-block">
-                        Ver Propiedad
-                    </a>
-                </div><!--.contenido-anuncio-->
-            </div><!--anuncio-->
-
-        </div> <!--.contenedor-anuncios-->
+        <?php 
+        $limite = 3;
+            include 'includes/templates/anuncios.php'; 
+        ?>
 
         <div class="alinear-derecha">
-            <a href="anuncios.php" class="boton-verde">Ver mas propiedades</a>
+            <a href="anuncios.php" class="btn btn-success rounded">Ver mas propiedades</a>
         </div>
     </section>
 
     <section class="imagen-contacto">
         <h2>Encuentra el lugar ideal para rentar</h2>
         <p>Llena el formulario de contacto y nos comunicaremos contigo</p>
-        <a href="contacto.php" class="boton-amarillo">Contactános</a>
+        <a href="contacto.php" class="btn btn-warning rounded"> <i class="fa fa-comment"></i>Contactános</a>
     </section>
 
     <div class="contenedor seccion seccion-inferior">
@@ -189,7 +92,7 @@ incluirTemplate('header', $inicio = true);
         <section class="testimoniales">
             <h3>Comentarios recientes</h3>
 
-            <div class="testimonial">
+            <div class="testimonial bg-success">
                 <blockquote>
                     El personal se comportó de una excelente forma, muy buena atención y la casa que me ofrecieron cumple con todas mis expectativas.
                 </blockquote>
