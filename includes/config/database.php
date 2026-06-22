@@ -9,6 +9,8 @@ function conectarDB() : mysqli{
         exit;
     }
 
+    mysqli_set_charset($db, 'utf8mb4');
+
     return $db;
 
 }
